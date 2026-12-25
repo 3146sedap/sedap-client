@@ -1,0 +1,48 @@
+{
+  "categories": [
+    { "id": 1, "name": "Milliy taomlar", "group": "food", "count": 12 },
+    { "id": 2, "name": "Pitsa", "group": "food", "count": 8 },
+    { "id": 3, "name": "Burger va lavash", "group": "food", "count": 10 },
+    { "id": 4, "name": "Salatlar", "group": "food", "count": 6 },
+    { "id": 5, "name": "Ichimliklar", "group": "drink", "count": 9 },
+    { "id": 6, "name": "Shirinliklar", "group": "food", "count": 5 }
+  ],
+  "foods": [
+    {
+      "id": 1,
+      "name": "Toshkent oshi",
+      "categoryId": 1,
+      "categoryName": "Milliy taomlar",
+      "price": 45000,
+      "cookMinutes": 25,
+      "imageUrl": "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&w=400&q=80"
+    },
+    {
+      "id": 2,
+      "name": "Pepperoni pitsa",
+      "categoryId": 2,
+      "categoryName": "Pitsa",
+      "price": 85000,
+      "cookMinutes": 20,
+      "imageUrl": "https://images.unsplash.com/photo-1628840042765-356cda07504e?auto=format&fit=crop&w=400&q=80"
+    },
+    {
+      "id": 3,
+      "name": "Mol go'shtli burger",
+      "categoryId": 3,
+      "categoryName": "Burger va lavash",
+      "price": 39000,
+      "cookMinutes": 15,
+      "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9452c58cd?auto=format&fit=crop&w=400&q=80"
+    },
+    {
+      "id": 4,
+      "name": "Sezar salati",
+      "categoryId": 4,
+      "categoryName": "Salatlar",
+      "price": 42000,
+      "cookMinutes": 10,
+      "imageUrl": "https://images.unsplash.com/photo-1550304943-4f24f54ddde9?auto=format&fit=crop&w=400&q=80"
+    }
+  ]
+}
