@@ -1,0 +1,84 @@
+{
+  "conversationId": "demo-conv-1",
+  "restaurant": {
+    "name": "Sedap Restoran",
+    "subtitle": "Qo'llab-quvvatlash xizmati",
+    "status": "online",
+    "replyTime": "~2 daq ichida javob",
+    "phone": "+998 71 200 45 45",
+    "hours": "09:00 – 23:00 (har kuni)",
+    "address": "Amir Temur ko'chasi 45, Toshkent",
+    "rating": 4.9
+  },
+  "activeOrder": {
+    "id": "ORD-8421",
+    "status": "COOKING",
+    "placedAt": "16:35",
+    "eta": "20–25 daqiqa",
+    "deliveryFee": 15000,
+    "paymentMethod": "Karta (kuryerga)",
+    "items": [
+      { "name": "Mol go'shtli burger", "qty": 2, "price": 39000 },
+      { "name": "Pepperoni pitsa", "qty": 1, "price": 85000 },
+      { "name": "Sezar salati", "qty": 1, "price": 42000 }
+    ]
+  },
+  "messages": [
+    {
+      "id": "msg-1",
+      "senderRole": "restaurant",
+      "senderName": "Sedap Operator",
+      "type": "text",
+      "text": "Assalomu alaykum! Sedap restoranining jonli yordam xizmatiga xush kelibsiz. 💚 Buyurtma, yetkazib berish yoki menyu bo'yicha istalgan savolingizni yozishingiz mumkin.",
+      "minutesAgo": 28,
+      "status": "read",
+      "reactions": {}
+    },
+    {
+      "id": "msg-2",
+      "senderRole": "customer",
+      "type": "order",
+      "text": "Buyurtmam bo'yicha yozmoqdaman",
+      "orderSnapshot": {
+        "id": "ORD-8421",
+        "status": "COOKING",
+        "summary": "2× Mol go'shtli burger, 1× Pepperoni pitsa, 1× Sezar salati",
+        "total": 220000
+      },
+      "minutesAgo": 18,
+      "status": "read",
+      "reactions": {}
+    },
+    {
+      "id": "msg-3",
+      "senderRole": "customer",
+      "type": "text",
+      "text": "Iltimos, burgerga achchiq sous solmang, alohida idishda qo'shib bera olasizmi?",
+      "minutesAgo": 17,
+      "status": "read",
+      "reactions": {}
+    },
+    {
+      "id": "msg-4",
+      "senderRole": "restaurant",
+      "senderName": "Madina · Operator",
+      "type": "text",
+      "text": "Albatta! Oshpazimizga darhol yetkazdim — achchiq sousni alohida idishda qadoqlab beramiz. ✅",
+      "minutesAgo": 12,
+      "status": "read",
+      "reactions": { "🙏": 1 }
+    },
+    {
+      "id": "msg-5",
+      "senderRole": "restaurant",
+      "senderName": "Sedap Oshxona",
+      "type": "image",
+      "text": "Taomlaringiz issiq va chiroyli qadoqlanmoqda. Yaqinda kuryerga topshiramiz! 🛵",
+      "imageKey": "orderReady",
+      "imageCaption": "Buyurtma #ORD-8421 — tayyorlanish jarayoni",
+      "minutesAgo": 4,
+      "status": "read",
+      "reactions": { "❤️": 1 }
+    }
+  ]
+}
