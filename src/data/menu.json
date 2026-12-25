@@ -1,0 +1,144 @@
+{
+  "categories": [
+    { "id": 1, "name": "Milliy taomlar", "group": "food" },
+    { "id": 2, "name": "Pitsa", "group": "food" },
+    { "id": 3, "name": "Burger va lavash", "group": "food" },
+    { "id": 4, "name": "Salatlar", "group": "food" },
+    { "id": 5, "name": "Ichimliklar", "group": "drink" },
+    { "id": 6, "name": "Shirinliklar", "group": "food" }
+  ],
+  "foods": [
+    {
+      "id": 1,
+      "name": "Toshkent oshi",
+      "description": "Mol go'shti, sariq sabzi va maxsus ziravorlar bilan tayyorlangan to'y oshi.",
+      "categoryId": 1,
+      "categoryName": "Milliy taomlar",
+      "price": 45000,
+      "cookMinutes": 25,
+      "isAvailable": true,
+      "imageUrl": "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&w=400&q=80"
+    },
+    {
+      "id": 2,
+      "name": "Pepperoni pitsa",
+      "description": "Yupqa xamir, motsarella pishlog'i va qarsildoq pepperoni kolbasalari.",
+      "categoryId": 2,
+      "categoryName": "Pitsa",
+      "price": 85000,
+      "cookMinutes": 20,
+      "isAvailable": true,
+      "imageUrl": "https://images.unsplash.com/photo-1628840042765-356cda07504e?auto=format&fit=crop&w=400&q=80"
+    },
+    {
+      "id": 3,
+      "name": "Mol go'shtli burger",
+      "description": "Shirali mol go'shti kotleti, chedder pishlog'i va yangi sabzavotlar.",
+      "categoryId": 3,
+      "categoryName": "Burger va lavash",
+      "price": 39000,
+      "cookMinutes": 15,
+      "isAvailable": true,
+      "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9452c58cd?auto=format&fit=crop&w=400&q=80"
+    },
+    {
+      "id": 4,
+      "name": "Sezar salati",
+      "description": "Tovuq filesi, aysberg salati, parmezan va klassik sezar sousi.",
+      "categoryId": 4,
+      "categoryName": "Salatlar",
+      "price": 42000,
+      "cookMinutes": 10,
+      "isAvailable": true,
+      "imageUrl": "https://images.unsplash.com/photo-1550304943-4f24f54ddde9?auto=format&fit=crop&w=400&q=80"
+    },
+    {
+      "id": 5,
+      "name": "Qozon kabob",
+      "description": "Yumshoq qo'y go'shti va qizarib pishgan kartoshka bilan.",
+      "categoryId": 1,
+      "categoryName": "Milliy taomlar",
+      "price": 62000,
+      "cookMinutes": 30,
+      "isAvailable": true,
+      "imageUrl": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=400&q=80"
+    },
+    {
+      "id": 6,
+      "name": "Margarita pitsa",
+      "description": "Yangi rayhon, pomidor sousi va cho'ziluvchan motsarella.",
+      "categoryId": 2,
+      "categoryName": "Pitsa",
+      "price": 72000,
+      "cookMinutes": 18,
+      "isAvailable": true,
+      "imageUrl": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=400&q=80"
+    },
+    {
+      "id": 7,
+      "name": "Tovuq lavash",
+      "description": "Grilda pishgan tovuq go'shti, bodring, pomidor va sarimsoqli sous.",
+      "categoryId": 3,
+      "categoryName": "Burger va lavash",
+      "price": 34000,
+      "cookMinutes": 12,
+      "isAvailable": true,
+      "imageUrl": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=400&q=80"
+    },
+    {
+      "id": 8,
+      "name": "Yunoncha salat",
+      "description": "Feta pishlog'i, zaytun, yangi bodring va zaytun yog'i.",
+      "categoryId": 4,
+      "categoryName": "Salatlar",
+      "price": 36000,
+      "cookMinutes": 10,
+      "isAvailable": true,
+      "imageUrl": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=400&q=80"
+    },
+    {
+      "id": 9,
+      "name": "Muzdek tarvuz sharbati",
+      "description": "Tabiiy yangi siqilgan tarvuz sharbati yalpiz bargi bilan.",
+      "categoryId": 5,
+      "categoryName": "Ichimliklar",
+      "price": 22000,
+      "cookMinutes": 5,
+      "isAvailable": true,
+      "imageUrl": "https://images.unsplash.com/photo-1589733955941-5eeaf752f6dd?auto=format&fit=crop&w=400&q=80"
+    },
+    {
+      "id": 10,
+      "name": "Limonad (yalpiz va laym)",
+      "description": "Salqin va tetiklashtiruvchi uy limonadi.",
+      "categoryId": 5,
+      "categoryName": "Ichimliklar",
+      "price": 19000,
+      "cookMinutes": 5,
+      "isAvailable": true,
+      "imageUrl": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=400&q=80"
+    },
+    {
+      "id": 11,
+      "name": "Shokoladli brauni",
+      "description": "Issiq shokoladli pirojniy muzqaymoq sharchasi bilan.",
+      "categoryId": 6,
+      "categoryName": "Shirinliklar",
+      "price": 29000,
+      "cookMinutes": 10,
+      "isAvailable": true,
+      "imageUrl": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=400&q=80"
+    },
+    {
+      "id": 12,
+      "name": "Chizkeyk (rezavorli)",
+      "description": "Yumshoq tvorogli chizkeyk qulupnay sousi bilan.",
+      "categoryId": 6,
+      "categoryName": "Shirinliklar",
+      "price": 35000,
+      "cookMinutes": 8,
+      "isAvailable": true,
+      "imageUrl": "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=400&q=80"
+    }
+  ]
+}
